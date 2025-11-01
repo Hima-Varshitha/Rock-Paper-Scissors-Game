@@ -76,7 +76,7 @@ img {
 #computer:hover {
     transform: scale(1.2);
 }
-.msg-container {
+/* .msg-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -89,7 +89,23 @@ img {
     box-shadow: 3px 3px 15px rgb(76, 76, 76);
     text-align: center;
 
+} */
+
+.msg-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    padding: 2rem;
+    background-color: beige;
+    width: 280px;
+    height: 50px;
+    margin: 2rem auto; /* Centers the box automatically */
+    box-shadow: 3px 3px 15px rgb(76, 76, 76);
+    text-align: center;
+    border-radius: 10px; /* Optional: looks smoother */
 }
+
 .msg-container:hover {
     box-shadow: 5px 5px 15px rgb(43, 43, 43);
 }
